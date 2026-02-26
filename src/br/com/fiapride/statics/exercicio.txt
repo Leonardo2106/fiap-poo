@@ -1,0 +1,1 @@
+Garrafinha D'água (Cor da tampinha: str, Marca: str, Pureza: float / abrirGarrafinha, derramarLiquido)
