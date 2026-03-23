@@ -1,6 +1,6 @@
 # Exercício OOP
 
-> **Aula 01 - 25/02/2026**  
+> **Checkpoint 1 - 23/03/2026**  
 > **Professor:** Ygor Moraes Martins dos Anjos
 
 **Aluno:** [Leonardo de Magalhães Piassa](mailto:rm563663@fiap.com.br)  
@@ -14,19 +14,18 @@ Este repositório apresenta a resolução e os ajustes aplicados em um exercíci
 
 A proposta foi estruturar a classe de forma mais funcional, aplicando métodos coerentes com o objeto representado e melhorando a lógica geral do código.
 
+
+### **Checkpoints**:
+- [README - Checkpoint1]()
+
 ---
 
 ## Arquivos de referência
 
-### Base da atividade
-- [arquivo (exercicio.txt)](src/br/com/fiapride/statics/exercicio.txt) — atividade enviada em **11/02/2026**
-
-### Comentário do professor
-![Comentário do professor](src/br/com/fiapride/statics/comentario-professor.png)
-*02/11/2026
-
 ### Diagrama UML
-- [POO-2026.asta](src/br/com/fiapride/statics/POO-2026.asta)
+- ARQUIVO1: [POO-2026.asta](src/br/com/fiapride/statics/POO-2026.asta)
+- ARQUIVO2: [diagramaAstah.png](src/br/com/fiapride/statics/diagramaAstah.png)
+- IMAGEM: ![img.png](src/br/com/fiapride/statics/diagramaAstah.png)
 
 ---
 
@@ -40,13 +39,13 @@ A classe representa uma garrafinha d’água no mundo real, contendo caracterís
 
 ```java
 public class GarrafinhaDAgua {
-    public String corDaTampa;
-    public String marca;
+    private String corDaTampa;
+    private String marca;
 
-    public double pureza;
-    public double volumeAtual;
+    private double pureza;
+    private double volumeAtual;
 
-    public boolean comGas;
+    private boolean comGas;
     private boolean tampaAberta;
 }
 ```
@@ -171,53 +170,6 @@ public String verificarPureza() {
     return resultado;
 }
 ```
-
----
-
-## Boas práticas aplicadas
-
-Além da modelagem da classe, também foram realizados ajustes no arquivo `SistemaPrincipal.java` para melhorar a interação com o usuário e a validação dos dados.
-
-### Validação de entrada
-
-Foi utilizada uma estrutura de repetição para impedir valores inválidos no volume da garrafinha:
-
-```java
-while (volumeAtual < 0 || volumeAtual > 1) {
-    System.out.println("\nERRO! Volume invalido!");
-
-    System.out.print("Volume do liquido (0,00):\t");
-    volumeAtual = scanner.nextDouble();
-}
-```
-
-**Objetivo:**  
-Garantir que o volume informado esteja dentro de um intervalo válido.
-
----
-
-### Estrutura de menu com `switch`
-
-Foi utilizado um `switch` simples e direto para tornar o código mais limpo e menos verboso:
-
-```java
-switch (opcao) {
-    case 1: garrafinha.abrirTampa(); continue;
-    case 2: garrafinha.fecharTampa(); continue;
-    case 3: garrafinha.derramarLiquido(); continue;
-    case 4: garrafinha.verificarPureza(); continue;
-    case 5: System.exit(0); break;
-}
-```
-
-**Objetivo:**  
-Melhorar a organização das ações disponíveis para o usuário no sistema principal.
-
----
-
-## Fluxograma
-
-- [Link do Fluxograma (Miro)](https://miro.com/app/board/uXjVG6Zq1hI=/?share_link_id=874457607709)
 
 ---
 
