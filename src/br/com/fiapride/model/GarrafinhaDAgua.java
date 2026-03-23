@@ -2,22 +2,93 @@ package br.com.fiapride.model;
 
 public class GarrafinhaDAgua {
 
-    public String corDaTampa;
-    public String marca;
+    private String corDaTampa;
+    private String marca;
 
-    public double pureza;
-    public double volumeAtual;
+    private double pureza;
+    private double volumeAtual;
 
-    public boolean comGas;
+    private boolean comGas;
     private boolean tampaAberta;
 
     public GarrafinhaDAgua(String corDaTampa, String marca, double pureza, double volumeAtual, boolean comGas) {
+        this.setCorDaTampa(corDaTampa);
+        this.setMarca(marca);
+        this.setPureza(pureza);
+        this.setVolumeAtual(volumeAtual);
+        this.setComGas(comGas);
+        this.setTampaAberta(false); // Por padrão começa fechada
+    }
+
+    public String getCorDaTampa() {
+        return corDaTampa;
+    }
+
+    private void setCorDaTampa(String corDaTampa) {
+        if (corDaTampa == null || corDaTampa.isBlank()) {
+            System.out.println("\n[ALERTA - Cor Da Tampa] Este campo não pode ser vazio");
+            return;
+        }
+
         this.corDaTampa = corDaTampa;
+
+    }
+
+    public String getMarca() {
+        return marca;
+    }
+
+    private void setMarca(String marca) {
+        if (marca == null || marca.isBlank()) {
+            System.out.println("\n[ALERTA - Marca] Este campo não pode ser vazio");
+            return;
+        }
+
         this.marca = marca;
+    }
+
+    public double getPureza() {
+        return pureza;
+    }
+
+    private void setPureza(double pureza) {
+        if (pureza < 0) {
+            System.out.println("\n[ALERTA - Pureza] O valor não pode ser negativo.\n");
+        } else if (pureza > 1) {
+            System.out.println("\n[ALERTA - Pureza] O valor não pode ultrapassar 1.0.\n");
+        }
+
         this.pureza = pureza;
+    }
+
+    public double getVolumeAtual() {
+        return volumeAtual;
+    }
+
+    private void setVolumeAtual(double volumeAtual) {
+        if (volumeAtual < 0) {
+            System.out.println("\n[ALERTA - Volume Atual] O valor não pode ser negativo.\n");
+        } else if (volumeAtual > 1) {
+            System.out.println("\n[ALERTA - Volume Atual] O valor não pode ultrapassar 1.0.\n");
+        }
+
         this.volumeAtual = volumeAtual;
+    }
+
+    public boolean isComGas() {
+        return comGas;
+    }
+
+    private void setComGas(boolean comGas) {
         this.comGas = comGas;
-        this.tampaAberta = false; // Por padrão começa fechada
+    }
+
+    public boolean isTampaAberta() {
+        return tampaAberta;
+    }
+
+    private void setTampaAberta(boolean tampaAberta) {
+        this.tampaAberta = tampaAberta;
     }
 
     public boolean abrirTampa() {
