@@ -14,9 +14,8 @@ Este repositório apresenta a resolução e os ajustes aplicados em um exercíci
 
 A proposta foi estruturar a classe de forma mais funcional, aplicando métodos coerentes com o objeto representado e melhorando a lógica geral do código.
 
-
-### **Checkpoints**:
-- [README - Checkpoint1]()
+### Checkpoints:
+- [Checkpoint 1](src/br/com/fiapride/statics/CHECKPOINT1.md)
 
 ---
 
@@ -34,21 +33,6 @@ A proposta foi estruturar a classe de forma mais funcional, aplicando métodos c
 ### `GarrafinhaDAgua.java`
 
 A classe representa uma garrafinha d’água no mundo real, contendo características físicas e comportamentos básicos.
-
-### Atributos da classe
-
-```java
-public class GarrafinhaDAgua {
-    private String corDaTampa;
-    private String marca;
-
-    private double pureza;
-    private double volumeAtual;
-
-    private boolean comGas;
-    private boolean tampaAberta;
-}
-```
 
 ### O que cada atributo representa
 
@@ -172,15 +156,3 @@ public String verificarPureza() {
 ```
 
 ---
-
-## Resumo
-
-Este exercício foi importante para praticar conceitos fundamentais de **orientação a objetos em Java**, como:
-
-- definição de classes e atributos
-- encapsulamento de estados
-- criação de métodos com regras de negócio
-- validação de entradas
-- organização da lógica principal do programa
-
-A modelagem da classe `GarrafinhaDAgua` buscou representar um objeto do mundo real de forma simples, funcional e coerente com a proposta da atividade.
